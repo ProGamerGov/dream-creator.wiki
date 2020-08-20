@@ -1,6 +1,6 @@
 ---
 
-# Projects that support Dream Creator models
+# Projects that support Dream-Creator models
 
 ---
 
