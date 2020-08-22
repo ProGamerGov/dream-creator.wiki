@@ -11,6 +11,9 @@ Models only require the `inceptionv1_caffe.py` from the `utils` directory/folder
 ```
 checkpoint = torch.load(<model_name>, map_location='cpu')
 
+# Load what model base to use
+base_model = checkpoint['base_model'] # String
+
 # Load list that contains (normalization mean, normalization standard deviation) in RGB format
 norm_vals = checkpoint['normalize_params'] # List of floats for preprocessing and deprocessing
 
