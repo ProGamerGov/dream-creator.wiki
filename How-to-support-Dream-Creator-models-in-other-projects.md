@@ -9,6 +9,7 @@
 Models only require the `inceptionv1_caffe.py` from the `utils` directory/folder and can be loaded like this:
 
 ```
+# Load model file
 checkpoint = torch.load(<model_name>, map_location='cpu')
 
 # Load what model base to use
@@ -47,7 +48,7 @@ import InceptionV1_Caffe
 # Create model definition
 cnn = InceptionV1_Caffe(n_classes, mode='bvlc', load_branches=has_branches)
 
-# Load pretrained model
+# Load pretrained model state_dict
 cnn.load_state_dict(checkpoint['model_state_dict'])
 ```
 
