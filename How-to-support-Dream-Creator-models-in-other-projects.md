@@ -13,13 +13,7 @@ Models only require the `inceptionv1_caffe.py` from the `utils` directory/folder
 checkpoint = torch.load(<model_name>, map_location='cpu')
 
 # Load what model base to use
-base_model = checkpoint['base_model'] # String
-
-# Get the Caffe Inception Class mode to use (Probably going to change this to make it simpler)
-mode = 'bvlc' if 'bvlc_googlenet' in base_model else None
-mode = 'p365' if 'places365_googlenet' in base_model else None
-mode = '5h' if 'inception5h' in base_model else None
-
+mode = checkpoint['base_model'] # String
 
 # Load list that contains (normalization mean, normalization standard deviation) in RGB format
 norm_vals = checkpoint['normalize_params'] # List of floats for preprocessing and deprocessing
@@ -46,7 +40,7 @@ Then to load the model:
 import InceptionV1_Caffe
 
 # Create model definition
-cnn = InceptionV1_Caffe(n_classes, mode='bvlc', load_branches=has_branches)
+cnn = InceptionV1_Caffe(n_classes, mode=mode, load_branches=has_branches)
 
 # Load pretrained model state_dict
 cnn.load_state_dict(checkpoint['model_state_dict'])
