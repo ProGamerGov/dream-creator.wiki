@@ -15,9 +15,9 @@ checkpoint = torch.load(<model_name>, map_location='cpu')
 base_model = checkpoint['base_model'] # String
 
 # Get the Caffe Inception Class mode to use (Probably going to change this to make it simpler)
-mode = 'bvlc' if 'bvlc_googlenet' in base_model
-mode = 'p365' if 'places365_googlenet' in base_model
-mode = '5h' if 'inception5h' in base_model
+mode = 'bvlc' if 'bvlc_googlenet' in base_model else None
+mode = 'p365' if 'places365_googlenet' in base_model else None
+mode = '5h' if 'inception5h' in base_model else None
 
 
 # Load list that contains (normalization mean, normalization standard deviation) in RGB format
