@@ -24,6 +24,7 @@ localresponsenorm2
 pool2
 ```
 
+The main layers are (including mixed and aux) are:
 
 ```
 mixed3a
