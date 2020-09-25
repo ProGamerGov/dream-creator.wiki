@@ -72,7 +72,7 @@ pool_proj_relu
 
 
 
-Every aux branch has the following layers:
+Every aux branch has the following sub layers:
 
 ```
 avg_pool
@@ -83,4 +83,7 @@ loss_fc_relu
 loss_dropout
 loss_classifier
 ```
+
+When visualizing features and freezing parts of a model, layers and sub layers should be separated with a `/`, `\`, or `.`.
+
 ---
