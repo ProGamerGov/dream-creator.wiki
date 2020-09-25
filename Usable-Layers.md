@@ -84,6 +84,6 @@ loss_dropout
 loss_classifier
 ```
 
-When visualizing features and freezing parts of a model, layers and sub layers should be separated with a `/`, `\`, or `.`. Examples: `mixed4b/conv_5x5`, `mixed5a\conv_1x1`, or `aux1.loss_fc_relu`.
+When visualizing features and freezing parts of a model, layers and sub layers should be separated with a `/`, `\`, or `.`. Examples: `mixed4b/conv_5x5`, `mixed5a\conv_1x1`, and `aux1.loss_fc_relu`.
 
 ---
