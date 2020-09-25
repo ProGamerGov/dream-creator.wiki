@@ -9,6 +9,21 @@ Every model created with Dream-Creator and all 3 starter models all basically sh
 ---
 
 
+The first set of layers are these. They have no sub layers.
+
+```
+conv1
+conv1_relu
+pool1
+localresponsenorm1
+conv2
+conv2_relu
+conv3
+conv3_relu
+localresponsenorm2
+pool2
+```
+
 Every Mixed layer has branches composed of sub layers:
 
 ```
