@@ -9,7 +9,7 @@ Every model created with Dream-Creator and all 3 starter models all basically sh
 ---
 
 
-The first set of layers are these. They have no sub layers.
+The first set of layers are:
 
 ```
 conv1
