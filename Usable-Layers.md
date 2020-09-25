@@ -24,6 +24,26 @@ localresponsenorm2
 pool2
 ```
 
+
+```
+mixed3a
+mixed3b
+pool3
+mixed4a
+aux1
+mixed4b
+mixed4c
+mixed4d
+aux2
+mixed4e
+pool4
+mixed5a
+mixed5b
+fc
+```
+
+
+
 Every Mixed layer has branches composed of sub layers:
 
 ```
@@ -49,4 +69,17 @@ pool_proj
 pool_proj_relu
 ```
 
+
+
+Every aux branch has the following layers:
+
+```
+avg_pool
+loss_conv
+loss_conv_relu
+loss_fc
+loss_fc_relu
+loss_dropout
+loss_classifier
+```
 ---
