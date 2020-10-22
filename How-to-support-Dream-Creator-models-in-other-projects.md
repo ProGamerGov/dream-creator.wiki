@@ -31,7 +31,11 @@ n_epochs = checkpoint['epoch'] # Integer
 optimizer = checkpoint['optimizer_state_dict'] # state_dict used for continuing training
 
 # Learning Rate Scheduler's State when model was saved
-lrscheduler = checkpoint['lrscheduler_state_dict']# state_dict used for continuing training
+lrscheduler = checkpoint['lrscheduler_state_dict'] # state_dict used for continuing training
+
+# The color correlation matrix needed for color decorrelation
+color_matrix = checkpoint['color_correlation_svd_sqrt'] # Tensor used for color correlation.
+
 ```
 
 Then to load the model:
